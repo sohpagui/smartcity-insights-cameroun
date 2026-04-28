@@ -1,0 +1,11 @@
+date_heure,ville,zone,prix_transport,duree_trajet,depenses_journalieres,operateur_reseau,qualite_reseau,niveau_stress,satisfaction
+2026-04-28 11:33:02,Yaoundé,Centre-ville,500,30,5000,MTN,4,2,4
+2026-04-28 11:35:11,Douala,Centre-ville,400,25,4000,Orange,5,5,4
+2026-04-28 11:36:51,Bafoussam,Centre-ville,550,30,5500,MTN,4,3,4
+2026-04-28 11:38:09,Garoua,Centre-ville,500,40,5000,Camtel,2,4,2
+2026-04-28 11:39:56,Bamenda,Centre-ville,350,25,3000,MTN,3,5,3
+2026-04-28 11:41:25,Ngaoundéré,Zone résidentielle,600,45,6200,Orange,2,2,3
+2026-04-28 11:42:38,Autre,Zone commerciale,400,45,3000,Camtel,2,4,3
+2026-04-28 11:44:11,Yaoundé,Zone résidentielle,1000,50,11000,Orange,5,1,5
+2026-04-28 11:45:32,Bafoussam,Périphérie,600,35,5600,Camtel,4,3,3
+2026-04-28 11:46:48,Douala,Zone commerciale,400,35,5000,MTN,4,4,3
